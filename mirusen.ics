@@ -4,46 +4,10 @@ PRODID:-//mirusen calendar//JP
 X-WR-CALNAME:みるせんっ！ ライブ
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-SUMMARY:みるせんっ！ Girls Festa -1219-
-DTSTART;TZID=Asia/Tokyo:20261219T095000
-DTEND;TZID=Asia/Tokyo:20261219T101000
-DTSTAMP:20261218T230323Z
-UID:mirusen-2026-12-19-28@laviera9.github.io
-DESCRIPTION:開場09:20 / 開演09:30\nみるせんっ！出番 09:50\n料
- 金: S3\,500円／A2\,000円（+1D・当日+500円）\nチケット: https
- ://tiget.net/events/547358\n出典: https://x.com/mirusen_idol/status/2133
- 853348738830726
-LOCATION:新宿clubSCIENCE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:みるせんっ！ IDOL IGNITION vol.10
-DTSTART;TZID=Asia/Tokyo:20261219T121500
-DTEND;TZID=Asia/Tokyo:20261219T123500
-DTSTAMP:20261218T230323Z
-UID:mirusen-2026-12-19-29@laviera9.github.io
-DESCRIPTION:開場11:20 / 開演11:30\nみるせんっ！出番 12:15\n料
- 金: 前売2\,500円／当日3\,000円（+1D）\nチケット: https://tig
- et.net/events/547835\n出典: https://x.com/mirusen_idol/status/2133143088
- 973644049
-LOCATION:新宿HEIST
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:みるせんっ！ [Spica Dream Fes] X'mas midnight
-DTSTART;TZID=Asia/Tokyo:20261219T203000
-DTEND;TZID=Asia/Tokyo:20261219T205000
-DTSTAMP:20261218T230323Z
-UID:mirusen-2026-12-19-30@laviera9.github.io
-DESCRIPTION:開場17:00 / 開演17:20\nみるせんっ！出番 20:30\n料
- 金: 前方3\,000円／一般2\,000円（+1D・当日+500円）\nチケッ
- ト: https://tiget.net/events/540273\n出典: https://x.com/mirusen_idol/s
- tatus/2133142214092169308
-LOCATION:秋葉原COSMIC LAB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:みるせんっ！ AKIBA IDOL FRONTIER
 DTSTART;TZID=Asia/Tokyo:20261220T133500
 DTEND;TZID=Asia/Tokyo:20261220T135500
-DTSTAMP:20261218T230323Z
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-20-31@laviera9.github.io
 DESCRIPTION:開場10:30 / 開演11:00\nみるせんっ！出番 13:35\n料
  金: S3\,500円／A2\,500円（+1D・当日+500円）\nチケット: https
@@ -54,20 +18,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:みるせんっ！ みるせんっ！定期公演～和久井美兎
  プロデュース公演～
-DTSTART;TZID=Asia/Tokyo:20261220T165000
-DTEND;TZID=Asia/Tokyo:20261220T185000
-DTSTAMP:20261218T230323Z
+DTSTART;TZID=Asia/Tokyo:20261220T172000
+DTEND;TZID=Asia/Tokyo:20261220T204000
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-20-32@laviera9.github.io
-DESCRIPTION:開場16:40 / 開演16:50\n料金: S:4\,000円／A:2\,000円（
- 当日+500円・+1D）\nチケット: https://tiget.net/events/547083\n出
- 典: https://x.com/mirusen_idol/status/2133449131138158924
+DESCRIPTION:開場16:10 / 開演16:20\nみるせんっ！出番 17:20\n料
+ 金: S:4\,000円／A:2\,000円（当日+500円・+1D）\nチケット: htt
+ ps://tiget.net/events/547083\n出典: https://x.com/mirusen_idol/status/21
+ 34285897290092873
 LOCATION:秋葉原コズミックラボ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:みるせんっ！ リネスマスイヴ2026
 DTSTART;TZID=Asia/Tokyo:20261224T185500
 DTEND;TZID=Asia/Tokyo:20261224T191500
-DTSTAMP:20261218T230323Z
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-24-33@laviera9.github.io
 DESCRIPTION:開場16:50 / 開演17:10\nみるせんっ！出番 18:55\n料
  金: 2\,500円（+1D）\nチケット: https://buzz-ticket.com/e/1224_ring
@@ -79,7 +44,7 @@ SUMMARY:みるせんっ！ 和久井美兎バースデーオフ会2026（
  時間・会場未発表）
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261218T230323Z
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-26-34@laviera9.github.io
 DESCRIPTION:詳細未発表\n出典: https://x.com/mirusen_idol/status/2128
  445576643809710
@@ -89,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:みるせんっ！ ATLEPY 那月仁美生誕祭
 DTSTART;TZID=Asia/Tokyo:20261226T103500
 DTEND;TZID=Asia/Tokyo:20261226T105500
-DTSTAMP:20261218T230323Z
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-26-35@laviera9.github.io
 DESCRIPTION:開場10:10 / 開演10:30\nみるせんっ！出番 10:35\n料
  金: 前売2\,800円／当日3\,300円（D代700円別）\nチケット: h
@@ -101,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:みるせんっ！ アイドルプラネタリウムVol.284
 DTSTART;TZID=Asia/Tokyo:20261226T122000
 DTEND;TZID=Asia/Tokyo:20261226T142000
-DTSTAMP:20261218T230323Z
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-26-36@laviera9.github.io
 DESCRIPTION:開場12:05 / 開演12:20\n料金: 予約1\,400円／当日1\,9
  00円（+1D）\nチケット: https://tiget.net/events/540247\n出典: htt
@@ -113,7 +78,7 @@ SUMMARY:みるせんっ！ 和久井美兎生誕祭 うさぎの国へよ
  うこそ
 DTSTART;TZID=Asia/Tokyo:20261227T113000
 DTEND;TZID=Asia/Tokyo:20261227T133000
-DTSTAMP:20261218T230323Z
+DTSTAMP:20261219T230711Z
 UID:mirusen-2026-12-27-37@laviera9.github.io
 DESCRIPTION:開場11:00 / 開演11:30\n料金: P10\,000円（BASE）／S4\,
  000円／A2\,000円（各+1D・当日+1\,000円）\nチケット: https://
