@@ -4,22 +4,11 @@ PRODID:-//mirusen calendar//JP
 X-WR-CALNAME:みるせんっ！ ライブ
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-SUMMARY:みるせんっ！ リネスマスイヴ2026
-DTSTART;TZID=Asia/Tokyo:20261224T185500
-DTEND;TZID=Asia/Tokyo:20261224T191500
-DTSTAMP:20261222T225829Z
-UID:mirusen-2026-12-24-33@laviera9.github.io
-DESCRIPTION:開場16:50 / 開演17:10\nみるせんっ！出番 18:55\n料
- 金: 2\,500円（+1D）\nチケット: https://buzz-ticket.com/e/1224_ring
- \n出典: https://x.com/mirusen_idol/status/2131739792488739172
-LOCATION:渋谷RING
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:みるせんっ！ 和久井美兎バースデーオフ会2026（
  時間・会場未発表）
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261222T225829Z
+DTSTAMP:20261224T230652Z
 UID:mirusen-2026-12-26-34@laviera9.github.io
 DESCRIPTION:詳細未発表\n出典: https://x.com/mirusen_idol/status/2128
  445576643809710
@@ -29,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:みるせんっ！ ATLEPY 那月仁美生誕祭
 DTSTART;TZID=Asia/Tokyo:20261226T103500
 DTEND;TZID=Asia/Tokyo:20261226T105500
-DTSTAMP:20261222T225829Z
+DTSTAMP:20261224T230652Z
 UID:mirusen-2026-12-26-35@laviera9.github.io
 DESCRIPTION:開場10:10 / 開演10:30\nみるせんっ！出番 10:35\n料
  金: 前売2\,800円／当日3\,300円（D代700円別）\nチケット: h
@@ -39,33 +28,35 @@ LOCATION:五反田G3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:みるせんっ！ アイドルプラネタリウムVol.284
-DTSTART;TZID=Asia/Tokyo:20261226T122000
-DTEND;TZID=Asia/Tokyo:20261226T142000
-DTSTAMP:20261222T225829Z
+DTSTART;TZID=Asia/Tokyo:20261226T151000
+DTEND;TZID=Asia/Tokyo:20261226T153000
+DTSTAMP:20261224T230652Z
 UID:mirusen-2026-12-26-36@laviera9.github.io
-DESCRIPTION:開場12:05 / 開演12:20\n料金: 予約1\,400円／当日1\,9
- 00円（+1D）\nチケット: https://tiget.net/events/540247\n出典: htt
- ps://x.com/CuN__idol/status/2133839683734163712
+DESCRIPTION:開場12:05 / 開演12:20\nみるせんっ！出番 15:10\n料
+ 金: 予約1\,400円／当日1\,900円（+1D）\nチケット: https://tig
+ et.net/events/540247\n出典: https://x.com/mirusen_idol/status/2136060869
+ 331325229
 LOCATION:秋葉原COSMIC LAB
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:みるせんっ！ 和久井美兎生誕祭 うさぎの国へよ
  うこそ
-DTSTART;TZID=Asia/Tokyo:20261227T110000
-DTEND;TZID=Asia/Tokyo:20261227T130000
-DTSTAMP:20261222T225829Z
+DTSTART;TZID=Asia/Tokyo:20261227T132500
+DTEND;TZID=Asia/Tokyo:20261227T202000
+DTSTAMP:20261224T230652Z
 UID:mirusen-2026-12-27-37@laviera9.github.io
-DESCRIPTION:開場10:45 / 開演11:00\n料金: P10\,000円（BASE）／S4\,
- 000円／A2\,000円（各+1D・当日+1\,000円）\nチケット: https://
- tiget.net/events/544081\n出典: https://x.com/mirusen_idol/status/2128444
- 145375301693
+DESCRIPTION:開場10:45 / 開演11:00\n出番: ももみと 13:25〜13:35 /
+  和久井美兎 16:40〜17:00 / みるせんっ！ 19:45〜20:20\n料金:
+  P10\,000円（BASE）／S4\,000円／A2\,000円（各+1D・当日+1\,000
+ 円）\nチケット: https://tiget.net/events/544081\n出典: https://x.c
+ om/mirusen_idol/status/2136059862790590934
 LOCATION:秋葉原コズミックラボ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:みるせんっ！ 野苺れみ生誕祭2026 NO ICHIGO\, NO LIFE！
 DTSTART;TZID=Asia/Tokyo:20261229T164000
 DTEND;TZID=Asia/Tokyo:20261229T170000
-DTSTAMP:20261222T225829Z
+DTSTAMP:20261224T230652Z
 UID:mirusen-2026-12-29-38@laviera9.github.io
 DESCRIPTION:開場15:40 / 開演16:00\nみるせんっ！出番 16:40\n料
  金: VIP8\,000円／一般2\,500円（+1D）\nチケット: https://ticket
